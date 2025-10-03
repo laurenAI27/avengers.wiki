@@ -3,4 +3,5 @@
 Hola Mundo
 
 ### Para mayor información 
-[Escríbame aquí]([Contact](https://github.com/laurenAI27/avengers/wiki/Contact))
+
+[Escríbame aquí](Contact)
